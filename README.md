@@ -46,10 +46,7 @@ Ho Chi Minh City, Vietnam 🇻🇳
 ### 🚀 Featured Projects
 
 #### **[Pilumen](https://github.com/Khangle272/Pilumen)** — Desktop Coding-Agent Harness *(MIT)*
-A fast, low-memory desktop app for the [Pi coding agent](https://github.com/earendil-works/pi), engineered for minimal resource usage and lean LLM context:
-- **Performance:** `312 ms` cold start, `66.8 KB` gzipped renderer bundle, `0` long tasks while streaming 5k tokens, and full renderer hibernation (`0` idle tab processes).
-- **Architecture:** Direct `MessageChannelMain` streaming, lazy-loaded CodeMirror 6 viewer, and 6 first-party extensions adding only `+304` context tokens.
-- **Stack:** `TypeScript` `Electron` `Svelte 5` `Node.js` `Vitest` `Playwright`
+A fast, low-memory desktop app for the [Pi coding agent](https://github.com/earendil-works/pi), engineered for minimal resource usage and lean LLM context
 
 #### **[RestaurantManagementSystem](https://github.com/Khangle272/RestaurantManagementSystem)** — IT Capstone Project
 Desktop management application for restaurant operations *(Đồ án CNTT Quản lý nhà hàng)*.
