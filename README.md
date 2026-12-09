@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Lê Khang 👋
+# Hi, I'm Khang 👋
 
 **Undergraduate IT Student at Ho Chi Minh City University of Industry and Trade (HUIT)**  
 Ho Chi Minh City, Vietnam 🇻🇳
@@ -15,7 +15,7 @@ Ho Chi Minh City, Vietnam 🇻🇳
 
 ### 👨‍💻 About Me
 
-- 🎓 Pursuing a B.S. in **Information Technology** at **HUIT** *(Expected Graduation: 202X)*
+- 🎓 Pursuing a B.S. in **Information Technology** at **HUIT** *(Expected Graduation: 2027)*
 - 🔭 Building **[Pilumen](https://github.com/Khangle272/Pilumen)** — a lightweight, keyboard-first desktop harness for the Pi coding agent
 - 🤗 Fine-tuning open-weight LLMs and publishing distillation datasets on **[Hugging Face](https://huggingface.co/khang272)**
 - 💻 Focused on **Desktop & Web Engineering**, **AI Developer Tools**, and **LLM Fine-Tuning**
