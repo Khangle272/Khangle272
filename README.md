@@ -2,7 +2,7 @@
 
 # Hi, I'm Khang 👋
 
-**Undergraduate IT Student at Ho Chi Minh City University of Industry and Trade (HUIT)**  
+**IT Student at Ho Chi Minh City University of Industry and Trade (HUIT)**  
 Ho Chi Minh City, Vietnam 🇻🇳
 
 [![GitHub](https://img.shields.io/badge/GitHub-Khangle272-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khangle272)
@@ -16,7 +16,6 @@ Ho Chi Minh City, Vietnam 🇻🇳
 ### 👨‍💻 About Me
 
 - 🎓 Pursuing a B.S. in **Information Technology** at **HUIT** *(Expected Graduation: 2027)*
-- 🔭 Building **[Pilumen](https://github.com/Khangle272/Pilumen)** — a lightweight, keyboard-first desktop harness for the Pi coding agent
 - 🤗 Fine-tuning open-weight LLMs and publishing distillation datasets on **[Hugging Face](https://huggingface.co/khang272)**
 - 💻 Focused on **Desktop & Web Engineering**, **AI Developer Tools**, and **LLM Fine-Tuning**
 - 📫 Reach me at **leluugiakhang077@gmail.com**
@@ -27,6 +26,7 @@ Ho Chi Minh City, Vietnam 🇻🇳
 
 **Languages & Frameworks**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Svelte 5](https://img.shields.io/badge/Svelte%205-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -44,9 +44,6 @@ Ho Chi Minh City, Vietnam 🇻🇳
 ---
 
 ### 🚀 Featured Projects
-
-#### **[Pilumen](https://github.com/Khangle272/Pilumen)** — Desktop Coding-Agent Harness *(MIT)*
-A fast, low-memory desktop app for the [Pi coding agent](https://github.com/earendil-works/pi), engineered for minimal resource usage and lean LLM context
 
 #### **[RestaurantManagementSystem](https://github.com/Khangle272/RestaurantManagementSystem)** — IT Capstone Project
 Desktop management application for restaurant operations *(Đồ án CNTT Quản lý nhà hàng)*.
